@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Falmouth Area Auction · local auctions and Buy it now</title>
+<meta name="description" content="A local marketplace for Falmouth, Woods Hole and the Upper Cape. Bid on items or buy them now, post your own, and arrange payment and pickup directly with your neighbor.">
+<meta name="theme-color" content="#012555">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Falmouth Area Auction">
+<meta property="og:description" content="Local auctions and Buy it now listings for Falmouth and the Upper Cape. Pay and pick up directly with the seller.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="strip">Buyers and sellers arrange payment and pickup directly. No payments are processed on this site.</div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#/"><img src="img/logo.svg" alt="" width="38" height="38"><span>Falmouth Area Auction<small>LOCAL BIDS · BUY IT NOW · PICKUP</small></span></a>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="main" id="nav">
+      <a href="#/browse" data-nav="browse">Browse</a>
+      <a href="#/browse?type=auction&sort=ending" data-nav="ending">Ending soon</a>
+      <a href="#/how" data-nav="how">How it works</a>
+      <a href="#/rules" data-nav="rules">Safety &amp; rules</a>
+      <a href="#/admin" data-nav="admin" id="nav-admin" hidden>Admin</a>
+      <a href="#/signin" data-nav="signin" id="nav-account">Sign in</a>
+      <a href="#/sell" class="cta" data-nav="sell">+ Post an item</a>
+    </nav>
+  </div>
+</header>
+<main id="app" tabindex="-1"><div class="wrap empty">Loading…</div></main>
+<footer class="site">
+  <div class="wrap cols">
+    <div><b>Falmouth Area Auction</b><br>A local marketplace for Falmouth, Woods Hole, Mashpee, Bourne, Sandwich and the Upper Cape.<br><small>Buyer and seller arrange payment and pickup themselves.</small></div>
+    <div><a href="#/how">How it works</a><br><a href="#/rules">Prohibited items &amp; safety</a><br><a href="#/terms">Terms</a></div>
+    <div><small>© <span id="yr"></span> Falmouth Area Auction. An independent local community site, not affiliated with the Town of Falmouth.</small></div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Quick links">
+  <a href="#/" data-tab="home"><span>⌂</span>Home</a>
+  <a href="#/browse" data-tab="browse"><span>🔎</span>Browse</a>
+  <a href="#/sell" data-tab="sell"><span>＋</span>Post</a>
+  <a href="#/messages" data-tab="messages"><span>✉</span>Messages</a>
+  <a href="#/me" data-tab="me"><span>👤</span>Me</a>
+</nav>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
