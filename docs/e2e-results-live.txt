@@ -1,0 +1,31 @@
+PASS home loads, brand + payment disclaimer shown
+PASS rules page lists prohibited items (weapons, peptides)
+PASS posting requires sign in
+PASS signup tab present
+PASS seller signs in with password
+PASS prohibited item (peptide) is rejected by the server
+PASS fixed-price listing posted with photo
+PASS uploaded photo is displayed on the listing
+PASS auction listing posted (blank start price defaults to $1)
+PASS default starting bid shows $1
+PASS buyer signs in
+PASS search finds the auction
+PASS category filter finds fixed listing
+PASS bid of $1 accepted, buyer is high bidder
+PASS seller sees no bid form on own auction
+PASS Buy it now marks the item sold to the buyer
+PASS buyer messages the seller (thread opens)
+PASS buyer reports a listing
+PASS seller sees the buyer's message in Messages
+PASS seller replies
+PASS buyer sees the reply
+PASS non-admin cannot use admin page
+PASS admin signs in
+PASS admin sees the open report
+PASS admin removes the reported listing
+PASS removed listing is hidden from the public
+PASS seller sees the removal notice and reason
+PASS admin can restore from the listing page
+PASS admin restores listing
+
+console errors:
